@@ -5,6 +5,7 @@
 4570	《Warhammer 40,000: Dawn of War》週年紀念版
 6270	Ducati World Championship
 6910	Deus Ex: Game of the Year Edition
+7830	Men of War™
 8790	GTR 2 FIA GT Racing Game
 9480	Saints Row 2
 9900	Star Trek Online
@@ -136,6 +137,7 @@
 285190	Warhammer 40,000: Dawn of War III
 285380	ON THE ROAD - The Truck Simulator
 288860	Realms of Arkania: Star Trail
+289300	Faces of War
 289950	Construction Simulator 2015
 290000	DubWars
 292410	Street Racing Syndicate
@@ -290,6 +292,7 @@
 489630	Warhammer 40,000: Gladius - Relics of War
 491060	League of Evil
 491540	The Bus
+492150	RPG World - Action RPG Maker
 492230	Space Hulk: Tactics (Classic)
 492840	Veterans Online - Open Beta
 493080	Card Quest
@@ -543,7 +546,6 @@
 857940	Nature Calls
 861650	Session: Skate Sim
 864550	Radiant One
-866020	Growtopia
 866420	TANKS
 867420	Andor - Wrecking Dawn
 868520	killer7
@@ -1015,7 +1017,6 @@
 1689620	BLEACH 魂魄覺醒
 1694600	THE HOUSE OF THE DEAD: Remake
 1695830	Baldur's Gate: Dark Alliance
-1697310	Demon Sighting
 1701380	Cricket 22
 1702130	ACL Pro Cornhole
 1707870	RiffTrax: The Game
@@ -1041,7 +1042,6 @@
 1742020	Idol Showdown
 1748610	Evil God Korone
 1753220	ANIME TETRIS
-1753730	The 8 Sins: New Hell Order
 1753900	World of Motors
 1759780	Mr. Manacle Octo Games
 1761390	初音未來 Project DIVA MEGA39’s＋
@@ -1086,7 +1086,6 @@
 1867270	MeteoHeroes
 1867510	WrestleQuest
 1867580	Final Space - The Rescue
-1871450	Missile Input
 1876350	HEROish
 1877020	咒術迴戰 雙華亂舞
 1880710	Tuition Academia
@@ -1376,6 +1375,7 @@
 2661260	Glitched Out: Chapter 1
 2666580	Pathfinder: Abomination Vaults
 2667020	Moorhuhn Invasion - Crazy Chicken Invasion
+2672060	嵐與山之彼端
 2676410	Miraculous - Paris Under Siege
 2677660	《印第安納瓊斯：古老之圈》
 2697000	The Legend of Khiimori
@@ -1553,8 +1553,6 @@
 3525790	汪汪隊立大功：恐龍世界
 3527760	RoboCop: Rogue City - Unfinished Business
 3533730	Warhammer 40,000: Boltgun - Words of Vengeance
-3540720	Dopdop Online
-3543170	Animal   Match
 3556750	Warhammer 40,000: Dawn of War - Definitive Edition
 3569250	The Sequencer
 3588460	Evel Knievel
@@ -1631,7 +1629,6 @@
 4042460	Tanks: 1985
 4049170	Disney•Pixar Toy Story: Retro Roundup!
 4049180	Disney•Pixar Toy Story 3 Complete Edition
-4052980	Aion - Part 1: Return to Palace
 4056590	Arthur's Math Games
 4056600	Arthur's Preschool
 4056610	Arthur's Reading Games
@@ -1673,7 +1670,6 @@
 4699430	The Birth Cry
 4744030	Star Trek: Shadow Frontier
 4760480	You Are Empty: Absolute Edition
-4769770	ChronoRewind: The Great Ritual
 4782240	超狗神探 : 汪者歸來
 4834760	Pool of Radiance: Ruins of Myth Drannor
 4847830	Living With Dad - Family Party
@@ -1685,7 +1681,6 @@
 4934830	Lucky Luke: The Lonesome Cowboy Collection
 5020530	Joker Master
 5028210	Granny Horror House
-5162870	Kibo to Yume
 5189950	Winx Club - Moonlight Quest
 5194220	Brixonia
 5239620	疯狂德州
