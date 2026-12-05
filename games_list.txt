@@ -1008,6 +1008,7 @@
 1665460	eFootball™
 1668080	Flåklypa Grand Prix
 1669490	Jerma & Otto: The Curse of the Late Streamer
+1673320	Survivor
 1678420	Blade Runner: Enhanced Edition
 1681430	机械战警：暴戾都市
 1681870	Cobra Kai 2: Dojos Rising
@@ -1375,7 +1376,6 @@
 2661260	Glitched Out: Chapter 1
 2666580	Pathfinder: Abomination Vaults
 2667020	Moorhuhn Invasion - Crazy Chicken Invasion
-2672060	嵐與山之彼端
 2676410	Miraculous - Paris Under Siege
 2677660	《印第安納瓊斯：古老之圈》
 2697000	The Legend of Khiimori
@@ -1476,6 +1476,7 @@
 3125750	EDENS ZERO
 3127230	PBA Pro Bowling 2026
 3127280	Marvel Contest of Champions
+3128270	Light Night Street
 3130400	Terrifier: The ARTcade Game
 3150480	阿嘉莎．克莉絲蒂：《尼羅河謀殺案》 (Agatha Christie - Death on the Nile)
 3169520	Warhammer 40,000: Space Marine - Master Crafted Edition
@@ -1682,7 +1683,6 @@
 5020530	Joker Master
 5028210	Granny Horror House
 5189950	Winx Club - Moonlight Quest
-5194220	Brixonia
 5239620	疯狂德州
 5284960	PISTA Racing PC
 5324480	Sourcebound
