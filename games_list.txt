@@ -5,7 +5,6 @@
 4570	《Warhammer 40,000: Dawn of War》週年紀念版
 6270	Ducati World Championship
 6910	Deus Ex: Game of the Year Edition
-7830	Men of War™
 8790	GTR 2 FIA GT Racing Game
 9480	Saints Row 2
 9900	Star Trek Online
@@ -137,7 +136,6 @@
 285190	Warhammer 40,000: Dawn of War III
 285380	ON THE ROAD - The Truck Simulator
 288860	Realms of Arkania: Star Trail
-289300	Faces of War
 289950	Construction Simulator 2015
 290000	DubWars
 292410	Street Racing Syndicate
@@ -219,11 +217,11 @@
 376680	Splendor
 377300	Thunder Tier One
 379980	Panzermadels: Tank Dating Simulator
+381940	Trials on Tatooine
 387130	Zombie Hunter, Inc.
 388060	The Escapists: The Walking Dead
 388960	Torn Tales
 389470	Call of Cthulhu: Shadow of the Comet
-390340	Umbrella Corps
 390520	PewDiePie: Legend of the Brofist
 399810	Call of Cthulhu®
 400800	MXGP2 - The Official Motocross Videogame
@@ -655,6 +653,7 @@
 1006270	oldbI tyt ?
 1007740	Refight:The Last Warship
 1009290	刀劍神域 彼岸遊境
+1011650	flyingshapes
 1011990	Dies irae ~Interview with Kaziklu Bey~
 1014050	Hockey Manager 20|20
 1016950	Blood Bowl 3
@@ -831,6 +830,7 @@
 1271700	HOT WHEELS UNLEASHED™
 1272830	Cube Projection
 1273400	《模擬建設》
+1275350	Ninja Kiwi Archive
 1276370	Elva the Eco Dragon
 1276760	七龍珠 破界鬥士
 1276810	The Outbound Ghost
@@ -973,6 +973,7 @@
 1576350	Blair Witch VR
 1577150	Tafl Champions: Ancient Chess
 1586700	MARSUPILAMI - HOOBADVENTURE
+1588540	Special Force Legion of Monsters
 1589290	Kitsu's Destiny
 1590320	Bro Falls
 1594400	GAI Stops Auto: Right Version Simulator
@@ -1008,7 +1009,6 @@
 1665460	eFootball™
 1668080	Flåklypa Grand Prix
 1669490	Jerma & Otto: The Curse of the Late Streamer
-1673320	Survivor
 1678420	Blade Runner: Enhanced Edition
 1681430	机械战警：暴戾都市
 1681870	Cobra Kai 2: Dojos Rising
@@ -1081,13 +1081,13 @@
 1849250	EA SPORTS™ WRC
 1850050	Alien: Rogue Incursion VR
 1852650	Operation Wolf Returns: First Mission
+1857810	七龍珠 異戰3
 1858630	刀劍神域 碎夢邊境
 1860150	Operation8 Project
 1867260	Way Down
 1867270	MeteoHeroes
 1867510	WrestleQuest
 1867580	Final Space - The Rescue
-1876350	HEROish
 1877020	咒術迴戰 雙華亂舞
 1880710	Tuition Academia
 1882240	Forgotten Realms: The Archives - Collection One
@@ -1166,6 +1166,7 @@
 2062690	Tour de France 2023
 2063610	Pro Cycling Manager 2023
 2070400	Smash
+2072560	DRAGON BALL GEKISHIN SQUADRA
 2072620	Dice Roller VR
 2073470	Kanjozoku Game レーサー Online Street Racing & Drift
 2073750	memory®
@@ -1260,6 +1261,7 @@
 2337630	AFL 23
 2340870	Rugby 25
 2344020	Silver Box Classics
+2344890	破洞小世界 呆望窗  Hole Small World
 2347080	霜港迷城
 2349140	KONOSUBA - God's Blessing on this Wonderful World! Love For These Clothes Of Desire!
 2350280	Monster Jam™ Showdown
@@ -1302,6 +1304,7 @@
 2434050	The Sisters 2 - Road to Fame
 2434120	PISTA Motorsport
 2436340	搖曳莊的幽奈小姐　溫泉迷宮 終極
+2436790	Sound Monster Soundboard
 2438970	Cascadia
 2438990	Ark Nova
 2440510	Forza Motorsport
@@ -1330,6 +1333,7 @@
 2488620	《F1® 24》
 2494340	Tour de France 2024
 2494350	Pro Cycling Manager 2024
+2494670	漫威鋼鐵人
 2495100	Hello Kitty Island Adventure
 2506480	Clue/Cluedo
 2511310	Pro Cycling Manager 25
@@ -1362,7 +1366,6 @@
 2596330	Micro Machines: Mini Challenge Mayhem
 2598120	The Cauldron Kids: The Summoning of Mr. Vermicelli
 2602020	The Smurfs – Dreams
-2605780	奇謀三國
 2617340	Terminator: Survivors
 2632490	The Lost Legends of Redwall: Feasts & Friends
 2633950	Rugrats: Adventures in Gameland
@@ -1422,6 +1425,7 @@
 2878220	Space Adventure Cobra - The Awakening
 2878600	哈利波特：魁地奇鬥士
 2878960	WWE 2K25
+2879030	AX : PORTAL SLAYERS
 2888190	SoundKilla
 2889830	Fortress Challenge : Fort Boyard
 2894820	Velvet Bite: Softly, with Teeth
@@ -1476,7 +1480,6 @@
 3125750	EDENS ZERO
 3127230	PBA Pro Bowling 2026
 3127280	Marvel Contest of Champions
-3128270	Light Night Street
 3130400	Terrifier: The ARTcade Game
 3150480	阿嘉莎．克莉絲蒂：《尼羅河謀殺案》 (Agatha Christie - Death on the Nile)
 3169520	Warhammer 40,000: Space Marine - Master Crafted Edition
@@ -1513,6 +1516,7 @@
 3327640	hololive Holo's花牌
 3328180	Snoopy & The Great Mystery Club
 3328480	TETRIS® THE GRAND MASTER 4 -ABSOLUTE EYE-
+3333850	Arkheron
 3339970	WendyQuest: Legend of the Four Corner Stones
 3344960	夏目友人帳 ～葉月之記～
 3352750	Kings of Emperor Bonaparte
@@ -1535,6 +1539,7 @@
 3432510	江湖日记
 3448650	Aliens: Fireteam Elite 2
 3452280	The Solitude Project
+3456660	PAYDAY: Aces High
 3462650	Creepshow
 3465710	戴帽子的貓：熱鬧雨天
 3468640	AFL 26
@@ -1615,15 +1620,20 @@
 3936530	Pro Cycling Manager 26
 3936610	地產大亨：星際大戰 英雄 vs 惡棍
 3940610	EA SPORTS™ Madden NFL 27
+3953490	Infinite Fantasy Battlefront
 3954580	Star Trek: Infection
+3957240	Sail Girl
+3960570	Nickelodeon Cozy Adventures
 3960600	Warrior Cats: Clans of the Forest
 3969340	Bibi & Tina – Auf die Pferde, fertig, los!
+3974640	Moomin Adventure VR
 3975060	Danger Mouse
 3977380	JAWS: Retro Edition
 3984650	城市獵人
 3985460	Football Club Manager 26 LIVE
 3996530	Maggie's Farmyard Adventure
 4005490	Nightmares
+4007490	Winx Club: The Magic is Back
 4008350	Beat The Champions
 4028820	Citizen Vigilante
 4033710	The Butcher's Village™
@@ -1644,11 +1654,11 @@
 4162160	新盗墓笔记（南派三叔正版授权）
 4162630	MINOS: Home A-Labyrinth
 4165620	R-Type Dimensions III
-4179450	Passion Bay
 4193730	THE NEWZEALAND STORY: Untold Adventure
 4199910	全軍破敵：戰鎚40000
+4214820	權力遊戲：國王大道
 4224240	Jujutsu Kaisen Phantom Parade
-4234600	Frontline Frenzy
+4234600	Stick Season
 4244160	Neopets - Mega Mini Games Collection - The Neopian Arcade Odyssey
 4245200	Warhammer Blood Bowl
 4251460	Godzilla: Destroy All Monsters Melee Remastered
@@ -1660,7 +1670,6 @@
 4356430	《NBA 2K27》
 4375120	地獄楽 パラダイスバトル
 4420730	GACHIAKUTA: BREAKOUT
-4424740	Agent of Strange: Arrival
 4434610	Hunter: The Reckoning – Deathwish
 4436840	Barbie™ Horse Ride & Rescue
 4452700	STAGE TOUR
@@ -1680,11 +1689,15 @@
 4902580	Jay and Silent Bob's Joint Venture
 4905780	藥師少女的獨語 ～真假皇弟～
 4934830	Lucky Luke: The Lonesome Cowboy Collection
+4966620	This mountain? Got it from my gramps.
 5020530	Joker Master
+5020540	Tanto
+5027050	Kinetether
 5028210	Granny Horror House
 5189950	Winx Club - Moonlight Quest
+5220670	BE@RBRICK HEROES
 5239620	疯狂德州
 5284960	PISTA Racing PC
 5324480	Sourcebound
 5359820	Bill & Ted's Excellent Adventure Arcade
-5367670	Conan: The Black Pyramid
+5367670	柯南：黑色金字塔
